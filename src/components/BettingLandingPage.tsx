@@ -32,7 +32,7 @@ const BettingLandingPage = () => {
 
         {/* Video Section */}
         <div className="mb-8">
-          <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
+          <div className="rounded-lg overflow-hidden shadow-lg h-80 md:h-96">
             <video 
               controls 
               className="w-full h-full object-cover object-top"
