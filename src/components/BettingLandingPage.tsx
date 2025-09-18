@@ -30,17 +30,14 @@ const BettingLandingPage = () => {
           </p>
         </div>
 
-        {/* Video Section */}
+        {/* Winning Proof Section */}
         <div className="mb-8">
-          <div className="rounded-lg overflow-hidden shadow-lg h-80 md:h-96">
-            <video 
-              controls 
-              className="w-full h-full object-cover object-top"
-              poster=""
-            >
-              <source src="/prediction-video.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+          <div className="rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src="/winning-tickets.jpeg"
+              alt="Winning betting tickets showing successful predictions"
+              className="w-full h-auto object-cover"
+            />
           </div>
         </div>
 
