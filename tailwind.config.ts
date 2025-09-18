@@ -47,6 +47,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        betting: {
+          blue: "hsl(var(--betting-blue))",
+          red: "hsl(var(--betting-red))",
+          "red-hover": "hsl(var(--betting-red-hover))",
+        },
+        separator: "hsl(var(--separator))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
