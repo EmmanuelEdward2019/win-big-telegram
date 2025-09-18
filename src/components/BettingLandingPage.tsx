@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { CheckCircle } from "lucide-react";
 
 const BettingLandingPage = () => {
-  const telegramLink = "https://t.me/+2NBYraNXWO82YjZk";
+  const telegramLink = "https://t.me/+qYMpR8zCIOZhYmY0";
 
   return (
     <div className="min-h-screen bg-background">
@@ -32,10 +32,10 @@ const BettingLandingPage = () => {
 
         {/* Video Section */}
         <div className="mb-8">
-          <div className="rounded-lg overflow-hidden shadow-lg">
+          <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
             <video 
               controls 
-              className="w-full h-auto"
+              className="w-full h-full object-cover object-top"
               poster=""
             >
               <source src="/prediction-video.mp4" type="video/mp4" />
