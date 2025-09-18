@@ -9,15 +9,9 @@ const BettingLandingPage = () => {
       {/* Header Section */}
       <div className="bg-betting-blue text-white py-8">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-2xl md:text-4xl font-bold mb-2">
-            Stop Guessing and Win Big !
+          <h1 className="text-xl md:text-2xl font-bold mb-2 leading-relaxed">
+            If you want to start getting massive results like the one in the screenshot below, then MAKE SURE you participate in every activity on the channel
           </h1>
-          <h2 className="text-xl md:text-2xl font-semibold mb-2">
-            No More Cut One!
-          </h2>
-          <h3 className="text-lg md:text-xl font-medium">
-            Boom Everyday!
-          </h3>
         </div>
       </div>
 
