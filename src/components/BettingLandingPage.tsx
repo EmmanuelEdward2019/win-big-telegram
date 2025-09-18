@@ -32,10 +32,10 @@ const BettingLandingPage = () => {
 
         {/* Video Section */}
         <div className="mb-8">
-          <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
+          <div className="rounded-lg overflow-hidden shadow-lg">
             <video 
               controls 
-              className="w-full h-full object-cover"
+              className="w-full h-auto"
               poster=""
             >
               <source src="/prediction-video.mp4" type="video/mp4" />
