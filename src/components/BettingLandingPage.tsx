@@ -35,6 +35,55 @@ const BettingLandingPage = () => {
           </div>
         </div>
 
+        {/* Attention Arrows */}
+        <div className="flex justify-center items-center gap-6 mb-4">
+          <div className="animate-bounce">
+            <svg 
+              width="40" 
+              height="40" 
+              viewBox="0 0 40 40" 
+              className="text-betting-red"
+              style={{ animationDelay: '0s' }}
+            >
+              <path 
+                d="M10 15 Q 20 5 30 15 L 25 20 L 30 25 Q 20 35 10 25 Z" 
+                fill="currentColor"
+                className="opacity-80"
+              />
+            </svg>
+          </div>
+          <div className="animate-bounce">
+            <svg 
+              width="40" 
+              height="40" 
+              viewBox="0 0 40 40" 
+              className="text-betting-red"
+              style={{ animationDelay: '0.2s' }}
+            >
+              <path 
+                d="M10 15 Q 20 5 30 15 L 25 20 L 30 25 Q 20 35 10 25 Z" 
+                fill="currentColor"
+                className="opacity-80"
+              />
+            </svg>
+          </div>
+          <div className="animate-bounce">
+            <svg 
+              width="40" 
+              height="40" 
+              viewBox="0 0 40 40" 
+              className="text-betting-red"
+              style={{ animationDelay: '0.4s' }}
+            >
+              <path 
+                d="M10 15 Q 20 5 30 15 L 25 20 L 30 25 Q 20 35 10 25 Z" 
+                fill="currentColor"
+                className="opacity-80"
+              />
+            </svg>
+          </div>
+        </div>
+
         {/* First CTA Button */}
         <div className="text-center mb-8">
           <Button 
