@@ -1,7 +1,11 @@
 import { Button } from "@/components/ui/button";
-import { CheckCircle } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { CheckCircle, BarChart3 } from "lucide-react";
+import { Link } from "react-router-dom";
+import { useAnalytics } from "@/hooks/useAnalytics";
 
 const BettingLandingPage = () => {
+  useAnalytics(); // Track visitors
   const telegramLink = "https://t.me/+qYMpR8zCIOZhYmY0";
 
   return (
@@ -9,6 +13,15 @@ const BettingLandingPage = () => {
       {/* Header Section */}
       <div className="bg-betting-blue text-white py-8">
         <div className="container mx-auto px-4 text-center">
+          <div className="flex justify-between items-center mb-4">
+            <div></div>
+            <Link to="/analytics">
+              <Button variant="outline" size="sm" className="flex items-center gap-2 text-white border-white hover:bg-white hover:text-betting-blue">
+                <BarChart3 className="h-4 w-4" />
+                Analytics
+              </Button>
+            </Link>
+          </div>
           <h1 className="text-xl md:text-2xl font-bold mb-2 leading-relaxed">
             If you want to start getting massive results like the one in the screenshot below, then MAKE SURE you participate in every activity on the channel
           </h1>
