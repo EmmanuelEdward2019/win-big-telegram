@@ -17,24 +17,6 @@ const BettingLandingPage = () => {
 
       {/* Main Content */}
       <div className="container mx-auto px-4 py-8 max-w-2xl">
-        {/* Features List */}
-        <div className="mb-8">
-          <div className="flex flex-col space-y-3">
-            <div className="flex items-center justify-center text-lg">
-              <CheckCircle className="text-betting-red mr-3 h-6 w-6" />
-              <span className="font-medium">Daily expert picks</span>
-            </div>
-            <div className="flex items-center justify-center text-lg">
-              <CheckCircle className="text-betting-red mr-3 h-6 w-6" />
-              <span className="font-medium">High winning rates</span>
-            </div>
-            <div className="flex items-center justify-center text-lg">
-              <CheckCircle className="text-betting-red mr-3 h-6 w-6" />
-              <span className="font-medium">100% FREE Games</span>
-            </div>
-          </div>
-        </div>
-
         {/* Attention Arrows */}
         <div className="flex justify-center items-center gap-8 mb-6">
           <div className="animate-bounce" style={{ animationDelay: '0s' }}>
@@ -134,6 +116,24 @@ const BettingLandingPage = () => {
               alt="Winning betting tickets showing successful predictions"
               className="w-full h-auto object-cover"
             />
+          </div>
+        </div>
+
+        {/* Features List */}
+        <div className="mb-8">
+          <div className="flex flex-col space-y-3">
+            <div className="flex items-center justify-center text-lg">
+              <CheckCircle className="text-betting-red mr-3 h-6 w-6" />
+              <span className="font-medium">Daily expert picks</span>
+            </div>
+            <div className="flex items-center justify-center text-lg">
+              <CheckCircle className="text-betting-red mr-3 h-6 w-6" />
+              <span className="font-medium">High winning rates</span>
+            </div>
+            <div className="flex items-center justify-center text-lg">
+              <CheckCircle className="text-betting-red mr-3 h-6 w-6" />
+              <span className="font-medium">100% FREE Games</span>
+            </div>
           </div>
         </div>
 
