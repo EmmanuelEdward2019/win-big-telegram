@@ -17,24 +17,6 @@ const BettingLandingPage = () => {
 
       {/* Main Content */}
       <div className="container mx-auto px-4 py-8 max-w-2xl">
-        {/* Intro Text */}
-        <div className="text-center mb-8">
-          <p className="text-betting-red text-lg md:text-xl font-semibold mb-8">
-            We give you accurate betting predictions tailored for everyone who is tired of losing everyday.
-          </p>
-        </div>
-
-        {/* Winning Proof Section */}
-        <div className="mb-8">
-          <div className="rounded-lg overflow-hidden shadow-lg">
-            <img 
-              src="/winning-tickets.jpeg"
-              alt="Winning betting tickets showing successful predictions"
-              className="w-full h-auto object-cover"
-            />
-          </div>
-        </div>
-
         {/* Features List */}
         <div className="mb-8">
           <div className="flex flex-col space-y-3">
@@ -54,7 +36,7 @@ const BettingLandingPage = () => {
         </div>
 
         {/* First CTA Button */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-8">
           <Button 
             variant="betting" 
             size="lg"
@@ -63,6 +45,17 @@ const BettingLandingPage = () => {
           >
             Join Our Telegram Channel NOW for FREE!
           </Button>
+        </div>
+
+        {/* Winning Proof Section */}
+        <div className="mb-8">
+          <div className="rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src="/winning-tickets.jpeg"
+              alt="Winning betting tickets showing successful predictions"
+              className="w-full h-auto object-cover"
+            />
+          </div>
         </div>
 
         {/* Middle Section */}
