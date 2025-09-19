@@ -36,47 +36,77 @@ const BettingLandingPage = () => {
         </div>
 
         {/* Attention Arrows */}
-        <div className="flex justify-center items-center gap-6 mb-4">
-          <div className="animate-bounce">
+        <div className="flex justify-center items-center gap-8 mb-6">
+          <div className="animate-bounce" style={{ animationDelay: '0s' }}>
             <svg 
-              width="40" 
-              height="40" 
-              viewBox="0 0 40 40" 
+              width="24" 
+              height="60" 
+              viewBox="0 0 24 60" 
               className="text-betting-red"
-              style={{ animationDelay: '0s' }}
             >
-              <path 
-                d="M10 15 Q 20 5 30 15 L 25 20 L 30 25 Q 20 35 10 25 Z" 
+              {/* Long vertical line */}
+              <line 
+                x1="12" 
+                y1="5" 
+                x2="12" 
+                y2="45" 
+                stroke="currentColor" 
+                strokeWidth="3"
+                className="opacity-80"
+              />
+              {/* Arrow head */}
+              <polygon 
+                points="12,50 6,40 18,40" 
                 fill="currentColor"
                 className="opacity-80"
               />
             </svg>
           </div>
-          <div className="animate-bounce">
+          <div className="animate-bounce" style={{ animationDelay: '0.3s' }}>
             <svg 
-              width="40" 
-              height="40" 
-              viewBox="0 0 40 40" 
+              width="24" 
+              height="60" 
+              viewBox="0 0 24 60" 
               className="text-betting-red"
-              style={{ animationDelay: '0.2s' }}
             >
-              <path 
-                d="M10 15 Q 20 5 30 15 L 25 20 L 30 25 Q 20 35 10 25 Z" 
+              {/* Long vertical line */}
+              <line 
+                x1="12" 
+                y1="5" 
+                x2="12" 
+                y2="45" 
+                stroke="currentColor" 
+                strokeWidth="3"
+                className="opacity-80"
+              />
+              {/* Arrow head */}
+              <polygon 
+                points="12,50 6,40 18,40" 
                 fill="currentColor"
                 className="opacity-80"
               />
             </svg>
           </div>
-          <div className="animate-bounce">
+          <div className="animate-bounce" style={{ animationDelay: '0.6s' }}>
             <svg 
-              width="40" 
-              height="40" 
-              viewBox="0 0 40 40" 
+              width="24" 
+              height="60" 
+              viewBox="0 0 24 60" 
               className="text-betting-red"
-              style={{ animationDelay: '0.4s' }}
             >
-              <path 
-                d="M10 15 Q 20 5 30 15 L 25 20 L 30 25 Q 20 35 10 25 Z" 
+              {/* Long vertical line */}
+              <line 
+                x1="12" 
+                y1="5" 
+                x2="12" 
+                y2="45" 
+                stroke="currentColor" 
+                strokeWidth="3"
+                className="opacity-80"
+              />
+              {/* Arrow head */}
+              <polygon 
+                points="12,50 6,40 18,40" 
                 fill="currentColor"
                 className="opacity-80"
               />
