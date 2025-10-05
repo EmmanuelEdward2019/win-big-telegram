@@ -10,7 +10,7 @@ const BettingLandingPage = () => {
   return (
     <div className="min-h-screen bg-background">
       {/* Header Section */}
-      <div className="bg-betting-blue text-white py-8">
+      <div className="bg-betting-blue text-white pt-12 pb-8">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-xl md:text-2xl font-bold mb-2 leading-relaxed">
             If you want to start getting massive results like the one in the screenshot below, then MAKE SURE you participate in every activity on the channel
