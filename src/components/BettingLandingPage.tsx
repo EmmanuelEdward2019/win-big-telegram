@@ -5,7 +5,7 @@ import { useAnalytics } from "@/hooks/useAnalytics";
 
 const BettingLandingPage = () => {
   useAnalytics(); // Track visitors
-  const telegramLink = "https://t.me/+5Ad2tXlUEHU0Y2Q0";
+  const telegramLink = "https://t.me/+3NDXcj9Fkhk3YWM0";
 
   return (
     <div className="min-h-screen bg-background">
