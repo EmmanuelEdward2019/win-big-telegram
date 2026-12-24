@@ -7,6 +7,16 @@ const BettingLandingPage = () => {
   useAnalytics(); // Track visitors
   const telegramLink = "https://t.me/+3NDXcj9Fkhk3YWM0";
 
+  const handleJoinTelegram = () => {
+    const fbq = (window as Window & { fbq?: (...args: unknown[]) => void }).fbq;
+    if (typeof fbq === "function") {
+      fbq("track", "Lead", {
+        content_name: "Telegram Channel Join",
+      });
+    }
+    window.open(telegramLink, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <div className="min-h-screen bg-background">
       {/* Header Section */}
@@ -105,7 +115,7 @@ const BettingLandingPage = () => {
             variant="betting" 
             size="lg"
             className="w-full max-w-md"
-            onClick={() => window.open(telegramLink, '_blank')}
+            onClick={handleJoinTelegram}
           >
             Join Our Telegram Channel NOW for FREE!
           </Button>
@@ -163,7 +173,7 @@ const BettingLandingPage = () => {
             variant="betting" 
             size="lg"
             className="w-full max-w-md"
-            onClick={() => window.open(telegramLink, '_blank')}
+            onClick={handleJoinTelegram}
           >
             Join Our Telegram Channel NOW for FREE!
           </Button>
